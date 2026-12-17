@@ -96,9 +96,9 @@
         const fade = Math.min(1, p.y / (h * 0.6)) * p.life;
         if (p.y < -10 || fade <= 0) Object.assign(p, spawn(false));
         const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
-        g.addColorStop(0, `rgba(255, 200, 120, ${fade})`);
-        g.addColorStop(0.4, `rgba(255, 110, 20, ${fade * 0.6})`);
-        g.addColorStop(1, "rgba(255, 60, 0, 0)");
+        g.addColorStop(0, `rgba(255, 150, 140, ${fade})`);
+        g.addColorStop(0.4, `rgba(225, 29, 46, ${fade * 0.6})`);
+        g.addColorStop(1, "rgba(160, 10, 20, 0)");
         ctx.fillStyle = g;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r * 4, 0, Math.PI * 2);

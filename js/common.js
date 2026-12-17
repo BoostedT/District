@@ -74,6 +74,7 @@
         <a href="index.html#requirements">Requirements</a>
         <a href="index.html#process">How to apply</a>
         <a href="index.html#faq">FAQ</a>
+        <a href="store.html">Store</a>
       </nav>
       <div class="nav-actions">
         ${discordButton()}
@@ -101,6 +102,7 @@
         </div>
         <div class="footer-links">
           <h4>Community</h4>
+          <a href="store.html">Donate store</a>
           ${socials}
         </div>
       </div>

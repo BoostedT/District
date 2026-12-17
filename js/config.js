@@ -1,11 +1,11 @@
 // ---------------------------------------------------------------------------
-// DISTRICT recruitment site settings — edit this file to change departments,
+// OBSIDIAN RP recruitment site settings — edit this file to change departments,
 // requirements, links and FAQ. Every department gets its own page at
 // department.html?d=<id>.
 // ---------------------------------------------------------------------------
 
 window.SITE = {
-  name: "DISTRICT",
+  name: "OBSIDIAN RP",
 
   // Discord invite link
   discordUrl: "https://discord.gg/YOUR-INVITE",
@@ -41,7 +41,7 @@ window.SITE = {
   generalRequirements: [
     "18 years or older",
     "A working, clear microphone",
-    "Member of the DISTRICT Discord",
+    "Member of the OBSIDIAN RP Discord",
     "Read and agree to the server rules",
     "No active bans or recent warnings",
   ],
@@ -116,7 +116,7 @@ window.SITE = {
       applyUrl: "",
       tagline: "Save lives when it matters most.",
       about:
-        "Fire & EMS responds to injuries, fires and rescues across the whole state. Medics bring the city back to life after shootouts, crashes and everything else DISTRICT throws at them.",
+        "Fire & EMS responds to injuries, fires and rescues across the whole state. Medics bring the city back to life after shootouts, crashes and everything else OBSIDIAN RP throws at them.",
       duties: [
         "Emergency medical response and patient care",
         "Hospital treatment and check-ups",
@@ -161,7 +161,7 @@ window.SITE = {
       applyUrl: "",
       tagline: "Uphold the law in the courtroom.",
       about:
-        "The DOJ runs the legal side of DISTRICT: court cases, warrants, lawyers and judges. It's for players who love detailed, serious roleplay and know how to argue a case.",
+        "The DOJ runs the legal side of OBSIDIAN RP: court cases, warrants, lawyers and judges. It's for players who love detailed, serious roleplay and know how to argue a case.",
       duties: [
         "Representing clients as a defence attorney or prosecutor",
         "Hearing cases and signing warrants as a judge",
@@ -203,9 +203,9 @@ window.SITE = {
       accent: "#ff2e9a",
       status: "closed",
       applyUrl: "",
-      tagline: "Help run DISTRICT behind the scenes.",
+      tagline: "Help run OBSIDIAN RP behind the scenes.",
       about:
-        "The staff team keeps DISTRICT fair and fun: handling reports, answering tickets and making sure everyone follows the rules. Staff are trusted members of the community who lead by example.",
+        "The staff team keeps OBSIDIAN RP fair and fun: handling reports, answering tickets and making sure everyone follows the rules. Staff are trusted members of the community who lead by example.",
       duties: [
         "Responding to in-game reports and Discord tickets",
         "Enforcing server rules fairly and consistently",
@@ -219,6 +219,90 @@ window.SITE = {
       ranks: ["Trial Moderator", "Moderator", "Senior Moderator", "Admin", "Senior Admin", "Head Admin"],
     },
   ],
+
+  // ---------------------------------------------------------------------------
+  // IN-SERVER DONATE STORE (/donate). Everything is priced in store credits.
+  // Credits are bought with real money through Tebex (creditPacks below).
+  // rarity: common | rare | epic | legendary
+  // image: file in assets/store/ (leave out for an icon placeholder)
+  // ---------------------------------------------------------------------------
+  store: {
+    buyUrl: "",   // your Tebex store link — leave empty to show the packs as "Buy in-game / Discord"
+    currency: "$",
+
+    creditPacks: [
+      { price: "5",  credits: 300,  bonus: 60 },
+      { price: "10", credits: 500,  bonus: 100 },
+      { price: "25", credits: 1000, bonus: 250 },
+      { price: "50", credits: 2000, bonus: 500 },
+    ],
+
+    categories: [
+      { id: "bundle",      name: "Bundles",     blurb: "Several things in one purchase, at a discount." },
+      { id: "vehicle",     name: "Vehicles",    blurb: "Delivered straight to your garage. More coming soon." },
+      { id: "weapon",      name: "Weapons",     blurb: "Added to your inventory." },
+      { id: "item",        name: "Items",       blurb: "Useful gear, delivered to your inventory." },
+      { id: "other",       name: "Customisation", blurb: "Make your character your own." },
+    ],
+
+    products: [
+      // Bundles
+      { cat: "bundle", name: "Starter Pack", rarity: "rare", cost: 1500, featured: true,
+        text: "Everything a new arrival needs, at a discount.",
+        contents: ["3× Repair Kit", "10× Bandage", "Pistol"] },
+
+      // Vehicles (priced in real money, not credits)
+      { cat: "vehicle", name: "1 of 1 Import", rarity: "legendary", price: "$50", featured: true,
+        text: "A one-of-a-kind import vehicle, delivered to your garage. Only one exists." },
+
+      // Weapons
+      { cat: "weapon", name: "Carbine Rifle", rarity: "legendary", cost: 3600 },
+      { cat: "weapon", name: "Heavy Shotgun", rarity: "epic", cost: 2800 },
+      { cat: "weapon", name: "SMG", rarity: "epic", cost: 2400 },
+      { cat: "weapon", name: "Heavy Revolver", rarity: "epic", cost: 2100 },
+      { cat: "weapon", name: "Vintage Pistol", rarity: "epic", cost: 1800 },
+      { cat: "weapon", name: "Pump Shotgun", rarity: "rare", cost: 2000 },
+      { cat: "weapon", name: "Micro SMG", rarity: "rare", cost: 1900 },
+      { cat: "weapon", name: "Marksman Pistol", rarity: "rare", cost: 1600 },
+      { cat: "weapon", name: "Pistol .50", rarity: "rare", cost: 1400 },
+      { cat: "weapon", name: "Heavy Pistol", rarity: "rare", cost: 1300 },
+      { cat: "weapon", name: "Pistol", rarity: "common", cost: 700 },
+      { cat: "weapon", name: "Knife", rarity: "common", cost: 350 },
+
+      // Items
+      { cat: "item", name: "Gold Bar", rarity: "legendary", cost: 3200, count: 1 },
+      { cat: "item", name: "Advanced Lockpick", rarity: "epic", cost: 900, count: 2 },
+      { cat: "item", name: "Body Armour", rarity: "rare", cost: 600, count: 3 },
+      { cat: "item", name: "Parachute", rarity: "rare", cost: 550, count: 2 },
+      { cat: "item", name: "First Aid Kit", rarity: "rare", cost: 500, count: 3 },
+      { cat: "item", name: "Repair Kit", rarity: "rare", cost: 450, count: 3 },
+      { cat: "item", name: "Binoculars", rarity: "common", cost: 320, count: 1 },
+      { cat: "item", name: "Radio", rarity: "common", cost: 300, count: 1 },
+      { cat: "item", name: "Lockpick", rarity: "common", cost: 250, count: 5 },
+      { cat: "item", name: "Bandage", rarity: "common", cost: 180, count: 10 },
+
+      // Customisation
+      { cat: "other", name: "Custom Plate", rarity: "epic", cost: 300, image: "platee.png", text: "Pick your own number plate (2–8 characters)." },
+      { cat: "other", name: "Custom Phone Number", rarity: "rare", cost: 250, image: "phone.png", text: "Choose your own phone number (6–10 digits)." },
+    ],
+
+    // Monthly subscriptions (Tebex recurring). comingSoon shows a badge instead of a button.
+    vip: {
+      benefits: [
+        "Limited vehicles per month", "Priority support 24/7", "Early access to new content", "Cash per month",
+        "VIP emotes", "Private workshop access", "Priority queue", "Character slots", "Garage slots",
+        "Job payout", "Exclusive Discord role", "Access to VIP clothing",
+      ],
+      tiers: [
+        { name: "OBSIDIAN SILVER", price: "$12.99 /mo", color: "#9aa5b8", comingSoon: true, url: "",
+          cells: ["x", "x", "x", "x", "x", "x", "check", "2", "3", "+15%", "check", "check"] },
+        { name: "OBSIDIAN GOLD", price: "$24.99 /mo", color: "#f0a030", comingSoon: true, url: "",
+          cells: ["x", "x", "x", "$10,000", "check", "check", "check", "4", "6", "+35%", "check", "check"] },
+        { name: "OBSIDIAN DIAMOND", price: "$44.99 /mo", color: "#5b8def", comingSoon: true, url: "",
+          cells: ["2", "check", "check", "$30,000", "check", "check", "check", "8", "Unlimited", "+60%", "check", "check"] },
+      ],
+    },
+  },
 
   faq: [
     {
