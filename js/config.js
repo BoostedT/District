@@ -227,63 +227,41 @@ window.SITE = {
   // image: file in assets/store/ (leave out for an icon placeholder)
   // ---------------------------------------------------------------------------
   store: {
-    buyUrl: "",   // your Tebex store link — leave empty to show the packs as "Buy in-game / Discord"
+    buyUrl: "",   // your Tebex store link (used by any pack with no url of its own) — leave empty to show the packs as "Buy in-game / Discord"
     currency: "$",
 
     creditPacks: [
-      { price: "5",  credits: 300,  bonus: 60 },
-      { price: "10", credits: 500,  bonus: 100 },
-      { price: "25", credits: 1000, bonus: 250 },
-      { price: "50", credits: 2000, bonus: 500 },
+      { price: "5",  url: "", credits: 300,  bonus: 60 },
+      { price: "10", url: "", credits: 500,  bonus: 100 },
+      { price: "25", url: "", credits: 1000, bonus: 250 },
+      { price: "50", url: "", credits: 2000, bonus: 500 },
     ],
 
     categories: [
-      { id: "bundle",      name: "Bundles",     blurb: "Several things in one purchase, at a discount." },
       { id: "vehicle",     name: "Vehicles",    blurb: "Delivered straight to your garage. More coming soon." },
-      { id: "weapon",      name: "Weapons",     blurb: "Added to your inventory." },
-      { id: "item",        name: "Items",       blurb: "Useful gear, delivered to your inventory." },
-      { id: "other",       name: "Customisation", blurb: "Make your character your own." },
+      { id: "weapon",      name: "Weapons",     blurb: "Exclusive custom weapon skins, added to your inventory." },
+      { id: "other",       name: "Customise", blurb: "Make your character your own." },
     ],
 
     products: [
-      // Bundles
-      { cat: "bundle", name: "Starter Pack", rarity: "rare", cost: 1500, featured: true,
-        text: "Everything a new arrival needs, at a discount.",
-        contents: ["3× Repair Kit", "10× Bandage", "Pistol"] },
-
       // Vehicles (priced in real money, not credits)
       { cat: "vehicle", name: "1 of 1 Import", rarity: "legendary", price: "$50", featured: true,
         text: "A one-of-a-kind import vehicle, delivered to your garage. Only one exists." },
 
-      // Weapons
-      { cat: "weapon", name: "Carbine Rifle", rarity: "legendary", cost: 3600 },
-      { cat: "weapon", name: "Heavy Shotgun", rarity: "epic", cost: 2800 },
-      { cat: "weapon", name: "SMG", rarity: "epic", cost: 2400 },
-      { cat: "weapon", name: "Heavy Revolver", rarity: "epic", cost: 2100 },
-      { cat: "weapon", name: "Vintage Pistol", rarity: "epic", cost: 1800 },
-      { cat: "weapon", name: "Pump Shotgun", rarity: "rare", cost: 2000 },
-      { cat: "weapon", name: "Micro SMG", rarity: "rare", cost: 1900 },
-      { cat: "weapon", name: "Marksman Pistol", rarity: "rare", cost: 1600 },
-      { cat: "weapon", name: "Pistol .50", rarity: "rare", cost: 1400 },
-      { cat: "weapon", name: "Heavy Pistol", rarity: "rare", cost: 1300 },
-      { cat: "weapon", name: "Pistol", rarity: "common", cost: 700 },
-      { cat: "weapon", name: "Knife", rarity: "common", cost: 350 },
-
-      // Items
-      { cat: "item", name: "Gold Bar", rarity: "legendary", cost: 3200, count: 1 },
-      { cat: "item", name: "Advanced Lockpick", rarity: "epic", cost: 900, count: 2 },
-      { cat: "item", name: "Body Armour", rarity: "rare", cost: 600, count: 3 },
-      { cat: "item", name: "Parachute", rarity: "rare", cost: 550, count: 2 },
-      { cat: "item", name: "First Aid Kit", rarity: "rare", cost: 500, count: 3 },
-      { cat: "item", name: "Repair Kit", rarity: "rare", cost: 450, count: 3 },
-      { cat: "item", name: "Binoculars", rarity: "common", cost: 320, count: 1 },
-      { cat: "item", name: "Radio", rarity: "common", cost: 300, count: 1 },
-      { cat: "item", name: "Lockpick", rarity: "common", cost: 250, count: 5 },
-      { cat: "item", name: "Bandage", rarity: "common", cost: 180, count: 10 },
+      // Weapons — custom skins sold in the in-game store (Immortal = top tier)
+      { cat: "weapon", name: "Galaxy", image: "galaxy.webp", tier: "Immortal", rarity: "legendary", cost: 2000 },
+      { cat: "weapon", name: "ARP Phoenix", image: "arp_phoenix.webp", tier: "Immortal", rarity: "legendary", cost: 2800 },
+      { cat: "weapon", name: "M249 Black x White", image: "m249_black_x_white.webp", tier: "Immortal", rarity: "legendary", cost: 2400 },
+      { cat: "weapon", name: "Redline Fang", image: "redline_fang.webp", tier: "Immortal", rarity: "legendary", cost: 1900 },
+      { cat: "weapon", name: "Devil AKM", image: "devilakm.webp", tier: "Mythical", rarity: "epic", cost: 2100 },
+      { cat: "weapon", name: "WF Glock", image: "wfglock.webp", tier: "Mythical", rarity: "epic", cost: 1800 },
+      { cat: "weapon", name: "Bubblegum SIG", image: "bubblegumsig.webp", tier: "Mythical", rarity: "epic", cost: 1600 },
+      { cat: "weapon", name: "Drip AS Val", image: "dripasval.webp", tier: "Mythical", rarity: "epic", cost: 1400 },
+      { cat: "weapon", name: "WF FAL", image: "wffal.webp", tier: "Mythical", rarity: "epic", cost: 1300 },
 
       // Customisation
       { cat: "other", name: "Custom Plate", rarity: "epic", cost: 300, image: "platee.png", text: "Pick your own number plate (2–8 characters)." },
-      { cat: "other", name: "Custom Phone Number", rarity: "rare", cost: 250, image: "phone.png", text: "Choose your own phone number (6–10 digits)." },
+      { cat: "other", name: "Private Phone Number", rarity: "rare", cost: 250, image: "phone.png", text: "Choose your own phone number (6–10 digits)." },
     ],
 
     // Monthly subscriptions (Tebex recurring). comingSoon shows a badge instead of a button.

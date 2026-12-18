@@ -10,8 +10,9 @@
   // --- Credit packs ------------------------------------------------------------
   document.getElementById("packGrid").innerHTML = ST.creditPacks
     .map((p) => {
-      const tag = ST.buyUrl ? "a" : "div";
-      const attrs = ST.buyUrl ? ` href="${esc(ST.buyUrl)}" target="_blank" rel="noopener"` : "";
+      const link = p.url || ST.buyUrl;
+      const tag = link ? "a" : "div";
+      const attrs = link ? ` href="${esc(link)}" target="_blank" rel="noopener"` : "";
       return `<${tag} class="pack"${attrs}>
         <span class="pack-price">${esc(ST.currency)}${esc(p.price)}</span>
         <strong>${fmt(p.credits)} credits</strong>
@@ -28,7 +29,7 @@
           ? `<img src="assets/store/${esc(p.image)}" alt="" loading="lazy">`
           : `<div class="product-ph">${icon(catIcon[p.cat])}</div>`
       }</div>
-      <span class="rarity">${RARITY[p.rarity] || ""}</span>
+      <span class="rarity">${esc(p.tier || RARITY[p.rarity] || "")}</span>
       <h3>${esc(p.name)}${p.count > 1 ? ` <span class="muted">×${p.count}</span>` : ""}</h3>
       ${p.text ? `<p class="muted small">${esc(p.text)}</p>` : ""}
       ${p.contents ? `<ul class="contents">${p.contents.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
