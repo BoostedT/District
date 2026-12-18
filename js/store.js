@@ -4,7 +4,7 @@
   const { esc, icon } = window.UI;
   const fmt = (n) => Number(n).toLocaleString("en-US");
 
-  const catIcon = { bundle: "trophy", vehicle: "bolt", weapon: "police", item: "mechanic", other: "staff" };
+  const catIcon = { bundle: "trophy", vehicle: "bolt", aircraft: "bolt", item: "trophy", weapon: "police", item: "mechanic", other: "staff" };
   const RARITY = { common: "Common", rare: "Rare", epic: "Epic", legendary: "Legendary" };
 
   // --- Credit packs ------------------------------------------------------------

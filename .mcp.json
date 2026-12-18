@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tebex": {
+      "type": "http",
+      "url": "https://creator.tebex.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TEBEX_MCP_TOKEN}"
+      }
+    }
+  }
+}
