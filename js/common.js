@@ -97,11 +97,11 @@
       </div>
       <div class="footer-cols">
         <div class="footer-links">
-          <h4>Departments</h4>
+          <h3>Departments</h3>
           ${S.departments.map((d) => `<a href="${deptUrl(d)}">${esc(d.short)}</a>`).join("")}
         </div>
         <div class="footer-links">
-          <h4>Community</h4>
+          <h3>Community</h3>
           <a href="store.html">Donate store</a>
           ${socials}
         </div>
