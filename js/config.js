@@ -8,7 +8,7 @@ window.SITE = {
   name: "OBSIDIAN RP",
 
   // Discord invite link
-  discordUrl: "https://discord.gg/YOUR-INVITE",
+  discordUrl: "https://discord.gg/gamuXvNg4",
 
   // Discord server ID. If the server widget is turned on (Server Settings →
   // Widget → Enable Server Widget) the site shows how many members are online.
