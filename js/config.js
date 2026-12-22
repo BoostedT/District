@@ -20,7 +20,7 @@ window.SITE = {
 
   // Used for any department that doesn't have its own applyUrl
   // (e.g. a Discord applications channel or a general Google Form).
-  defaultApplyUrl: "https://discord.gg/YOUR-INVITE",
+  defaultApplyUrl: "https://discord.gg/gamuXvNg4",
 
   socials: {
     facebook: "",
