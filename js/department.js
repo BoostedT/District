@@ -20,6 +20,10 @@
   }
 
   document.title = `${d.short} · ${S.name} Recruitment`;
+  const canon = document.createElement("link");
+  canon.rel = "canonical";
+  canon.href = `https://www.obsidian-rp.com/department.html?d=${encodeURIComponent(id)}`;
+  document.head.appendChild(canon);
   page.style.setProperty("--accent", d.accent);
 
   const list = (items) =>
