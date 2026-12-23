@@ -91,9 +91,6 @@ window.SITE.store = {
     { cat: "weapon", name: "Bowie Primknife", image: "items/bowie_primknife.webp", cost: 1200 },
     { cat: "weapon", name: "MP5 Nezo", image: "items/mp5_nezo.webp", cost: 1200 },
 
-    // Customisation
-    { cat: "other", name: "Custom Plate", image: "items/custom_plate.webp", rarity: "epic", cost: 300, text: "Pick your own number plate (2–8 characters)." },
-    { cat: "other", name: "Private Phone Number", image: "items/private_phone_number.webp", rarity: "rare", cost: 250, text: "Choose your own phone number (6–10 digits)." },
   ],
 
   // Monthly subscriptions (Tebex recurring). comingSoon shows a badge instead of a button.
