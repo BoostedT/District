@@ -781,6 +781,10 @@ main { min-height: 100vh; }
 .store-warning strong { display: block; color: var(--amber); font-size: 1.05rem; }
 .store-warning p { margin-top: 4px; color: var(--text); font-size: 0.93rem; }
 
+.product.buyable { cursor: pointer; text-decoration: none; }
+.product.buyable:hover { border-color: var(--rc); }
+.buy-cta { margin-top: 6px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-light); }
+.product.buyable:hover .buy-cta { color: #fff; }
 .product-warn { margin-top: 4px; padding: 8px 10px; font-size: 0.8rem; line-height: 1.4; color: var(--text); background: rgba(251, 191, 36, 0.08); border: 1px solid var(--amber); border-radius: 8px; }
 .product-warn strong { color: var(--amber); }
 

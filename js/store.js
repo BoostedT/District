@@ -22,8 +22,12 @@
     .join("");
 
   // --- Product tabs ------------------------------------------------------------
-  const card = (p) => `
-    <article class="product r-${esc(p.rarity)}">
+  const card = (p) => {
+    const link = p.buy ? ST.buyUrl : "";
+    const tag = link ? "a" : "article";
+    const attrs = link ? ` href="${esc(link)}" target="_blank" rel="noopener"` : "";
+    return `
+    <${tag} class="product r-${esc(p.rarity)}${link ? " buyable" : ""}"${attrs}>
       <div class="product-art${p.square ? " sq" : ""}">${
         p.image
           ? `<img src="assets/store/${esc(p.image)}" alt="" loading="lazy">`
@@ -35,7 +39,9 @@
       ${p.warn ? `<p class="product-warn"><strong>⚠ Warning:</strong> ${esc(p.warn)}</p>` : ""}
       ${p.contents ? `<ul class="contents">${p.contents.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
       <div class="price">${p.price ? esc(p.price) : `${fmt(p.cost)} <small>credits</small>`}</div>
-    </article>`;
+      ${link ? `<span class="buy-cta">Buy on Tebex →</span>` : ""}
+    </${tag}>`;
+  };
 
   const tabs = document.getElementById("storeTabs");
   const body = document.getElementById("storeBody");
