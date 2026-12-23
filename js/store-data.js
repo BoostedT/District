@@ -91,6 +91,18 @@ window.SITE.store = {
     { cat: "weapon", name: "Bowie Primknife", image: "items/bowie_primknife.webp", cost: 1200 },
     { cat: "weapon", name: "MP5 Nezo", image: "items/mp5_nezo.webp", cost: 1200 },
 
+
+    // Character slots (real money, bought through Tebex). Packages don't stack: the highest one counts.
+    // Everyone starts with 1 slot, so the 3-slot package is 4 characters in total (the maximum).
+    { cat: "other", name: "1 Character Slot", square: true, image: "items/character_slot_2.webp", rarity: "rare", price: "$19.99",
+      text: "Play up to 2 characters: the 1 everyone starts with, plus 1 more. Your Discord must be linked to FiveM.",
+      warn: "Slot packages don't add together. Only your highest one counts. Maximum 4 characters in total." },
+    { cat: "other", name: "2 Character Slots", square: true, image: "items/character_slot_3.webp", rarity: "epic", price: "$39.99",
+      text: "Play up to 3 characters: the 1 everyone starts with, plus 2 more. Your Discord must be linked to FiveM.",
+      warn: "Slot packages don't add together. Only your highest one counts. Maximum 4 characters in total." },
+    { cat: "other", name: "3 Character Slots", square: true, image: "items/character_slot_4.webp", rarity: "legendary", price: "$59.99",
+      text: "Play up to 4 characters: the 1 everyone starts with, plus 3 more. Your Discord must be linked to FiveM.",
+      warn: "Slot packages don't add together. Only your highest one counts. Maximum 4 characters in total." },
   ],
 
   // Monthly subscriptions (Tebex recurring). comingSoon shows a badge instead of a button.

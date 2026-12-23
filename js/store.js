@@ -24,7 +24,7 @@
   // --- Product tabs ------------------------------------------------------------
   const card = (p) => `
     <article class="product r-${esc(p.rarity)}">
-      <div class="product-art">${
+      <div class="product-art${p.square ? " sq" : ""}">${
         p.image
           ? `<img src="assets/store/${esc(p.image)}" alt="" loading="lazy">`
           : `<div class="product-ph">${icon(catIcon[p.cat])}</div>`
@@ -32,6 +32,7 @@
       <span class="rarity">${esc(p.tier || RARITY[p.rarity] || "")}</span>
       <h3>${esc(p.name)}${p.count > 1 ? ` <span class="muted">×${p.count}</span>` : ""}</h3>
       ${p.text ? `<p class="muted small">${esc(p.text)}</p>` : ""}
+      ${p.warn ? `<p class="product-warn"><strong>⚠ Warning:</strong> ${esc(p.warn)}</p>` : ""}
       ${p.contents ? `<ul class="contents">${p.contents.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
       <div class="price">${p.price ? esc(p.price) : `${fmt(p.cost)} <small>credits</small>`}</div>
     </article>`;
