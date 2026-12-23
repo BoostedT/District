@@ -6,7 +6,7 @@
 // image: file in assets/store/ (leave out for an icon placeholder)
 // ---------------------------------------------------------------------------
 window.SITE.store = {
-  buyUrl: "",   // your Tebex store link (used by any pack with no url of its own) — leave empty to show the packs as "Buy in-game / Discord"
+  buyUrl: "https://obsidianrp.tebex.store/",   // your Tebex store link (used by any pack with no url of its own) — leave empty to show the packs as "Buy in-game / Discord"
   currency: "$",
 
   creditPacks: [
@@ -14,6 +14,7 @@ window.SITE.store = {
     { price: "10", url: "", credits: 500,  bonus: 100 },
     { price: "25", url: "", credits: 1000, bonus: 250 },
     { price: "50", url: "", credits: 2000, bonus: 500 },
+    { price: "100", url: "", credits: 4000, bonus: 1000 },
   ],
 
   categories: [

@@ -776,11 +776,14 @@ a.pack:hover { transform: translateY(-3px); border-color: var(--brand); }
 main { min-height: 100vh; }
 
 /* Store: fixed sizes so JS-built content doesn't shift the page */
-.pack-grid { grid-template-columns: repeat(2, 1fr); min-height: 296px; }
+.pack-grid { grid-template-columns: repeat(2, 1fr); min-height: 448px; }
 .pack { height: 140px; justify-content: center; }
 .store-tabs { min-height: 104px; align-content: flex-start; }
 #storeBody { min-height: 900px; }
 @media (min-width: 600px) {
-  .pack-grid { grid-template-columns: repeat(4, 1fr); min-height: 140px; }
+  .pack-grid { grid-template-columns: repeat(3, 1fr); min-height: 296px; }
   .store-tabs { min-height: 48px; }
+}
+@media (min-width: 900px) {
+  .pack-grid { grid-template-columns: repeat(5, 1fr); min-height: 140px; max-width: 1000px; }
 }
